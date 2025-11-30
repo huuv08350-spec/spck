@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Trang Giới Thiệu Phim</title>
+    <style>
+      body {
+        margin: 0;
+        font-family: Arial, sans-serif;
+        background: #111;
+        color: #fff;
+      }
+      header {
+        background: #222;
+        padding: 20px;
+        text-align: center;
+        font-size: 28px;
+        font-weight: bold;
+      }
+      .container {
+        padding: 20px;
+        max-width: 1000px;
+        margin: auto;
+      }
+      .movie-card {
+        display: flex;
+        background: #1b1b1b;
+        border-radius: 10px;
+        overflow: hidden;
+        margin-bottom: 20px;
+      }
+      .movie-card img {
+        width: 200px;
+        height: 300px;
+        object-fit: cover;
+      }
+      .movie-info {
+        padding: 20px;
+      }
+      .movie-info h2 {
+        margin-top: 0;
+      }
+      .rating {
+        color: gold;
+        font-size: 18px;
+        margin: 8px 0;
+      }
+      .btn {
+        padding: 10px 15px;
+        background: #e50914;
+        border: none;
+        border-radius: 5px;
+        color: white;
+        cursor: pointer;
+      }
+      .btn:hover {
+        opacity: 0.8;
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      Trang Giới Thiệu Phim
+      <nav style="margin-top: 10px">
+        <a href="#" style="color: white; margin: 0 15px; text-decoration: none"
+          >Trang chủ</a
+        >
+        <a href="#" style="color: white; margin: 0 15px; text-decoration: none"
+          >Liên hệ</a
+        >
+        <a href="#" style="color: white; margin: 0 15px; text-decoration: none"
+          >Lịch sử tìm kiếm</a
+        >
+      </nav>
+    </header>
+
+    <div class="container">
+      <div class="movie-card">
+        <img
+          src="https://media.vov.vn/sites/default/files/styles/large/public/2022-10/4_6.jpeg.jpg"
+          alt="Poster phim"
+        />
+        <div class="movie-info">
+          <h2>Tên Phim: One piece</h2>
+          <div class="rating">⭐ 9.0/10</div>
+          <p>
+            "One Piece" là một bộ phim hoạt hình kể về cuộc phiêu lưu của Monkey
+            D. Luffy và băng hải tặc Mũ Rơm trong hành trình tìm kiếm kho báu
+            One Piece huyền thoại.
+          </p>
+          <a
+            href="https://www.iq.com/album/one-piece-dao-hai-tac-1999-1bk9icvr331?lang=vi_vn"
+            class="btn"
+            >Xem ngay</a
+          >
+          <br><br>
+          <button class="btn commentBtn">Xem bình luận</button>
+                <div class="commentBox" style="margin-top:15px; padding:10px; background:#2a2a2a; border-radius:8px; display:none;">
+                    <h3>Bình luận</h3>
+                    <ul style="font-size:16px; line-height:1.5;">
+                        <li><strong>Minh:</strong> Phim rất hay!</li>
+                        <li><strong>Huy:</strong> Hiệu ứng đỉnh cao!</li>
+                    </ul>
+                </div>
+          
+        </div>
+      </div>
+
+      <div class="movie-card">
+        <img
+          src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS5hYw-xzulB5hsdna2JtlLw3FPvCNQXXk7cg&s"
+          alt="Poster phim"
+        />
+        <div class="movie-info">
+          <h2>Tên Phim: Naruto</h2>
+          <div class="rating">⭐ 8.5/10</div>
+          <p>
+            "Naruto" là một thương hiệu giải trí nổi tiếng của Nhật Bản bao gồm
+            loạt manga, anime truyền hình và nhiều bộ phim điện ảnh. Câu chuyện
+            xoay quanh Uzumaki Naruto, một ninja trẻ tuổi ồn ào và hiếu động,
+            với ước mơ trở thành Hokage (người lãnh đạo làng).
+          </p>
+          <a
+            href="https://www.iq.com/play/naruto-tap-1-u4dmtg76b8?lang=vi_vn"
+            class="btn"
+            >Xem ngay</a
+          >
+           <br><br>
+          <button class="btn commentBtn">Xem bình luận</button>
+                <div class="commentBox" style="margin-top:15px; padding:10px; background:#2a2a2a; border-radius:8px; display:none;">
+                    <h3>Bình luận</h3>
+                    <ul style="font-size:16px; line-height:1.5;">
+                        <li><strong>Ẩn danh:</strong> Phim có chiêu thức rất đẹp !</li>
+                        <li><strong>An:</strong> Đối với mình tập 296 là hay nhất !</li>
+                    </ul>
+                </div>
+        </div>
+      </div>
+
+      <div class="movie-card">
+        <img
+          src="https://vcdn1-giaitri.vnecdn.net/2025/09/09/thanh-guom-OTWJ-1757392606-8369-1757393652.jpg?w=0&h=0&q=100&dpr=2&fit=crop&s=5_81YP6lStVBTcsWO7yu6Q"
+          alt="Poster phim"
+        />
+        <div class="movie-info">
+          <h2>Tên Phim: Demon Slayer</h2>
+          <div class="rating">⭐ 9.5/10</div>
+          <p>
+            Truyện kể về hành trình trở thành kiếm sĩ diệt quỷ của thiếu niên
+            Kamado Tanjirō sau khi gia đình cậu bị quỷ sát hại và em gái Nezuko
+            của cậu bị biến thành quỷ
+          </p>
+          <a
+            href="https://www.iq.com/search?query=Demon%20Slayer%3A%20Kimetsu%20no%20Yaiba%20Hashira%20Training%20Arc&originInput=de#!"
+            class="btn"
+            >Xem ngay</a
+          >
+           <br><br>
+          <button class="btn commentBtn">Xem bình luận</button>
+                <div class="commentBox" style="margin-top:15px; padding:10px; background:#2a2a2a; border-radius:8px; display:none;">
+                    <h3>Bình luận</h3>
+                    <ul style="font-size:16px; line-height:1.5;">
+                        <li><strong>Banana:</strong> Phim có độ họa khá đẹp được làm lại quá kinh </li>
+                        <li><strong>Fan:</strong> thằng main được tác giả cho độ may mắn nhân 10!</li>
+                    </ul>
+                </div>
+           
+    <section id="lienhe" style="padding: 40px; display: none">
+      <h2>Liên hệ</h2>
+      <p>Email: contact@phimhay.com</p>
+      <p>SĐT: 0123 456 789</p>
+    </section>
+
+    <section id="lichsu" style="padding: 40px; display: none">
+      <h2>Lịch sử tìm kiếm</h2>
+      <p>Chưa có dữ liệu tìm kiếm.</p>
+    </section>
+
+    <script>
+      const home = document.querySelector(".container");
+      const lienhe = document.getElementById("lienhe");
+      const lichsu = document.getElementById("lichsu");
+
+      document.querySelectorAll("nav a")[0].onclick = () => {
+        home.style.display = "block";
+        lienhe.style.display = "none";
+        lichsu.style.display = "none";
+      };
+      document.querySelectorAll("nav a")[1].onclick = () => {
+        home.style.display = "none";
+        lienhe.style.display = "block";
+        lichsu.style.display = "none";
+      };
+      document.querySelectorAll("nav a")[2].onclick = () => {
+        home.style.display = "none";
+        lienhe.style.display = "none";
+        lichsu.style.display = "block";
+      };
+    </script>
+    <script>
+        const commentButtons = document.querySelectorAll('.commentBtn');
+        const comments = document.getElementById('comments');
+
+        commentButtons.forEach(btn => {
+            btn.onclick = () => {
+                const box = btn.parentElement.querySelector('.commentBox');
+                box.style.display = box.style.display === 'none' ? 'block' : 'none';
+            };
+        });(btn => {
+            btn.onclick = () => {
+                home.style.display = 'none';
+                lienhe.style.display = 'none';
+                lichsu.style.display = 'none';
+                comments.style.display = 'block';
+            };
+        });
+    </script>
+  </body>
+</html>
